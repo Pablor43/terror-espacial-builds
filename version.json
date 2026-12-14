@@ -1,0 +1,12 @@
+{
+ "build": 3,
+ "version": "0.3",
+ "exe_rev": 1,
+ "size": 30243776,
+ "sha256": "b8f7b8e91fef1dc6ed3536d83cee5413554982feb598e469f5d80bc25cd37f09",
+ "iv": "7cae089b1aa596dd4aad82ee751f9843",
+ "parts": [
+  "update.00"
+ ],
+ "notes": "Salón con cúpula, Steam, actualizador"
+}
